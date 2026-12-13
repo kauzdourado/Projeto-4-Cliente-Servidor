@@ -16,3 +16,16 @@ conn, endereco = servidor.accept()
 print("Conexão estabelecida com:", endereco)
 
 leitor = conn.makefile('r', encoding='utf-8')
+linha = leitor.readline()
+if linha == "":
+    print("O cliente desconectou sem mandar nada.")
+else:
+    pedido = json.loads(linha)
+    print("Pedido recebido:", pedido)
+    resposta = {"status": "ok", "dados": []}
+    texto = json.dumps(resposta) + "\n"
+    conn.sendall(texto.encode('utf-8'))
+
+leitor.close()
+conn.close()
+servidor.close()
