@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# conexao.py
+
+>>>>>>> 640591f7be52cbd452ebd60d68044e5d34b8a7ae
 import os
 
 import mysql.connector
@@ -22,4 +27,8 @@ def conectar():
 if __name__ == "__main__":
     conexao = conectar()
     print("Conectado ao MySQL, versão", conexao.get_server_info())
+<<<<<<< HEAD
     conexao.close()
+=======
+    conexao.close()
+>>>>>>> 640591f7be52cbd452ebd60d68044e5d34b8a7ae

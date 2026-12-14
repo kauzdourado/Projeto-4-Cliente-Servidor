@@ -1,7 +1,13 @@
 __pycache__/
+<<<<<<< HEAD
 *.pyc
 .venv/
 .env
 database/config.py
 .vscode/
 .idea/
+=======
+.venv/
+database/config.py
+.env
+>>>>>>> 640591f7be52cbd452ebd60d68044e5d34b8a7ae
